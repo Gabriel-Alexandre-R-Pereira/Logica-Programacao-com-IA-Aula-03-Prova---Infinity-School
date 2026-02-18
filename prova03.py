@@ -13,4 +13,4 @@ while tentativa <= 3:
 
     tentativa += 1
 else:
-    print("Máximo de 3 tentativas atingido, mas não se perocupe, você sempre poderá voltar para tentar novamente.")
+    print("Máximo de 3 tentativas atingido, mas não se preocupe, você sempre poderá voltar para tentar novamente.")
